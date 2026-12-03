@@ -1,0 +1,403 @@
+
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="TUTOR BOT — Telegram-помічник для репетиторів. Можливості, комплектації та тарифи.">
+    <meta name="theme-color" content="#0b0e0d">
+
+    <title>TUTOR BOT — chinkadze_dev</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="tutor-bot.css">
+</head>
+
+<body>
+
+    <!-- NAVIGATION -->
+    <header class="topbar">
+        <div class="container nav">
+
+            <a class="brand" href="index.html">
+                chinkadze<span>_dev</span>
+            </a>
+
+            <button class="menu-toggle" id="menuToggle"
+                    aria-label="Відкрити меню"
+                    aria-expanded="false">
+                Меню
+            </button>
+
+            <nav class="nav-links" id="navLinks">
+                <a href="index.html#about">Про мене</a>
+                <a href="index.html#skills">Навички</a>
+                <a href="index.html#projects">Проєкти</a>
+                <a href="#pricing">Тарифи</a>
+                <a href="#contact">Контакти</a>
+            </nav>
+
+        </div>
+    </header>
+
+
+    <main>
+        <div class="container">
+
+            <!-- BOT HERO -->
+            <section class="bot-hero">
+
+                <div class="bot-breadcrumb">
+                    <a href="index.html#projects">← Назад до проєктів</a>
+                    <span>/</span>
+                    <span>TUTOR BOT</span>
+                </div>
+
+                <div class="bot-hero-content">
+
+                    <div class="bot-hero-text">
+
+                        <div class="eyebrow">
+                            [ TELEGRAM BOT / PYTHON ]
+                        </div>
+
+                        <h1>
+                            TUTOR <span class="accent">BOT</span>
+                        </h1>
+
+                        <p class="hero-copy">
+                            Цифровий помічник для репетиторів,
+                            який допомагає організувати навчальний процес
+                            та керувати роботою з учнями в Telegram.
+                        </p>
+
+                        <div class="hero-actions">
+                            <a class="button" href="#pricing">
+                                Переглянути тарифи ↗
+                            </a>
+
+                            <a class="button secondary" href="#features">
+                                Можливості бота
+                            </a>
+                        </div>
+
+                    </div>
+
+                    <div class="bot-hero-visual">
+                        <img
+                            src="tutor-bot-lab.webp"
+                            alt="Інтерфейс TUTOR BOT"
+                            onerror="this.style.display='none'"
+                        >
+                    </div>
+
+                </div>
+
+                <div class="bot-tech-tags">
+                    <span>Python</span>
+                    <span>aiogram 3</span>
+                    <span>SQLite</span>
+                    <span>Telegram API</span>
+                </div>
+
+            </section>
+
+
+            <!-- ABOUT BOT -->
+            <section id="about-bot" class="reveal">
+
+                <div class="section-kicker">
+                    01 / Про проєкт
+                </div>
+
+                <h2>Що таке TUTOR BOT?</h2>
+
+                <p class="bot-section-description">
+                    TUTOR BOT — це Telegram-помічник, розроблений
+                    для репетиторів. Його завдання — зібрати основні
+                    інструменти для організації занять в одному місці.
+                </p>
+
+                <div class="bot-info-grid">
+
+                    <article class="bot-info-card">
+                        <span class="bot-info-number">01</span>
+                        <h3>Для репетиторів</h3>
+                        <p>
+                            Допомагає організувати роботу з групами
+                            та окремими учнями.
+                        </p>
+                    </article>
+
+                    <article class="bot-info-card">
+                        <span class="bot-info-number">02</span>
+                        <h3>У Telegram</h3>
+                        <p>
+                            Основні інструменти доступні
+                            безпосередньо в Telegram.
+                        </p>
+                    </article>
+
+                    <article class="bot-info-card">
+                        <span class="bot-info-number">03</span>
+                        <h3>Окремий екземпляр</h3>
+                        <p>
+                            Для кожного репетитора передбачається
+                            окремий екземпляр бота.
+                        </p>
+                    </article>
+
+                </div>
+
+            </section>
+
+
+            <!-- FEATURES -->
+            <section id="features" class="reveal">
+
+                <div class="section-kicker">
+                    02 / Можливості
+                </div>
+
+                <h2>Основний функціонал</h2>
+
+                <p class="section-intro">
+                    Інструменти для щоденної організації
+                    навчального процесу.
+                </p>
+
+                <div class="bot-feature-grid">
+
+                    <article class="bot-feature-card">
+                        <span class="bot-feature-icon">01</span>
+                        <h3>Групи та учні</h3>
+                        <p>
+                            Організація навчальних груп
+                            та інформації про учнів.
+                        </p>
+                    </article>
+
+                    <article class="bot-feature-card">
+                        <span class="bot-feature-icon">02</span>
+                        <h3>Розклад занять</h3>
+                        <p>
+                            Зручне зберігання та перегляд
+                            інформації про заняття.
+                        </p>
+                    </article>
+
+                    <article class="bot-feature-card">
+                        <span class="bot-feature-icon">03</span>
+                        <h3>Домашні завдання</h3>
+                        <p>
+                            Організація домашніх завдань
+                            для учнів.
+                        </p>
+                    </article>
+
+                    <article class="bot-feature-card">
+                        <span class="bot-feature-icon">04</span>
+                        <h3>Навчальні матеріали</h3>
+                        <p>
+                            Зберігання та надання учням
+                            навчальних матеріалів.
+                        </p>
+                    </article>
+
+                    <article class="bot-feature-card">
+                        <span class="bot-feature-icon">05</span>
+                        <h3>Нагадування</h3>
+                        <p>
+                            Нагадування, пов'язані
+                            з навчальним процесом.
+                        </p>
+                    </article>
+
+                    <article class="bot-feature-card">
+                        <span class="bot-feature-icon">06</span>
+                        <h3>Інформація про репетитора</h3>
+                        <p>
+                            Основна інформація про репетитора
+                            в боті.
+                        </p>
+                    </article>
+
+                </div>
+
+            </section>
+
+
+            <!-- PRICING -->
+            <section class="pricing-section" id="pricing">
+
+                <div class="section-heading">
+                    <span class="section-label">// ВАРТІСТЬ</span>
+
+                    <h2>Оберіть свою комплектацію</h2>
+
+                    <p>
+                        Оберіть тариф, який найкраще відповідає
+                        потребам вашої репетиторської діяльності.
+                    </p>
+                </div>
+
+                <div class="pricing-grid">
+
+                    <!-- BASIC -->
+                    <article class="pricing-card">
+
+                        <span class="pricing-name">BASIC</span>
+
+                        <h3>499 грн</h3>
+
+                        <p class="pricing-subtitle">
+                            Базова комплектація
+                        </p>
+
+                        <ul>
+                            <li>Групи та учні</li>
+                            <li>Розклад занять</li>
+                            <li>Домашні завдання</li>
+                            <li>Навчальні матеріали</li>
+                            <li>Нагадування</li>
+                            <li>Інформація про репетитора</li>
+                        </ul>
+
+                        <a class="button pricing-button"
+                           href="https://t.me/Danielnchik"
+                           target="_blank"
+                           rel="noopener noreferrer">
+                            Замовити BASIC ↗
+                        </a>
+
+                    </article>
+
+
+                    <!-- PLUS -->
+                    <article class="pricing-card featured">
+
+                        <span class="pricing-name">PLUS</span>
+
+                        <span class="pricing-badge">
+                            Популярний вибір
+                        </span>
+
+                        <h3>999 грн</h3>
+
+                        <p class="pricing-subtitle">
+                            Розширена комплектація
+                        </p>
+
+                        <ul>
+                            <li>Усе з Basic</li>
+                            <li>Облік відвідуваності</li>
+                            <li>Облік оплачених занять</li>
+                            <li>Облік оплат і заборгованостей</li>
+                            <li>Статистика учнів</li>
+                        </ul>
+
+                        <a class="button pricing-button"
+                           href="https://t.me/Danielnchik"
+                           target="_blank"
+                           rel="noopener noreferrer">
+                            Замовити PLUS ↗
+                        </a>
+
+                    </article>
+
+
+                    <!-- PRO -->
+                    <article class="pricing-card">
+
+                        <span class="pricing-name">PRO</span>
+
+                        <h3>1 499 грн</h3>
+
+                        <p class="pricing-subtitle">
+                            Повна комплектація
+                        </p>
+
+                        <ul>
+                            <li>Усе з Plus</li>
+                            <li>Тести та контрольні</li>
+                            <li>Здача домашніх завдань</li>
+                            <li>Автоматичні звіти</li>
+                            <li>Повідомлення батькам</li>
+                            <li>Запис на заняття</li>
+                        </ul>
+
+                        <a class="button pricing-button"
+                           href="https://t.me/Danielnchik"
+                           target="_blank"
+                           rel="noopener noreferrer">
+                            Замовити PRO ↗
+                        </a>
+
+                    </article>
+
+                </div>
+
+                <p class="pricing-note">
+                    Ціни орієнтовні та можуть змінюватися.
+                    Доступність додаткових модулів і склад комплектації
+                    узгоджуються перед замовленням.
+                    Вартість хостингу та обслуговування розраховується окремо.
+                </p>
+
+            </section>
+
+
+            <!-- CONTACT -->
+            <section id="contact" class="reveal">
+
+                <div class="contact-panel">
+
+                    <div class="section-kicker">
+                        03 / Замовлення
+                    </div>
+
+                    <h2>
+                        Зацікавив TUTOR BOT?
+                    </h2>
+
+                    <p>
+                        Напиши мені в Telegram, щоб обговорити
+                        комплектацію та деталі замовлення.
+                    </p>
+
+                    <a class="button"
+                       href="https://t.me/Danielnchik"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        Написати в Telegram ↗
+                    </a>
+
+                </div>
+
+            </section>
+
+        </div>
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="container footer-inner">
+
+            <span>
+                © <span id="year">2026</span> chinkadze_dev
+            </span>
+
+            <a href="index.html#projects">
+                ← Усі проєкти
+            </a>
+
+        </div>
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
