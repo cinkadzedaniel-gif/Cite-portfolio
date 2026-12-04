@@ -1,0 +1,577 @@
+
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Beauty Bot — Telegram-бот для автоматизації запису клієнтів у салони краси та до приватних майстрів.">
+    <meta name="theme-color" content="#0b0e0d">
+
+    <title>Beauty Bot — chinkadze_dev</title>
+    <link rel="icon" type="image/png" href="facion.png"> 
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="buaty-bot.css">
+</head>
+
+<body>
+
+    <!-- NAVIGATION -->
+    <header class="topbar">
+        <div class="container nav">
+
+            <a class="brand" href="index.html">
+                chinkadze<span>_dev</span>
+            </a>
+
+            <button class="menu-toggle" id="menuToggle"
+                    aria-label="Відкрити меню"
+                    aria-expanded="false">
+                Меню
+            </button>
+
+            <nav class="nav-links" id="navLinks">
+                <a href="index.html#about">Про мене</a>
+                <a href="index.html#skills">Навички</a>
+                <a href="index.html#projects">Проєкти</a>
+                <a href="#pricing">Тарифи</a>
+                <a href="#contact">Контакти</a>
+            </nav>
+
+        </div>
+    </header>
+
+
+    <main>
+        <div class="container">
+
+            <!-- BEAUTY BOT HERO -->
+            <section class="bot-hero">
+
+                <div class="bot-breadcrumb">
+                    <a href="index.html#projects">← Назад до проєктів</a>
+                    <span>/</span>
+                    <span>BEAUTY BOT</span>
+                </div>
+
+                <div class="bot-hero-content">
+
+                    <div class="bot-hero-text">
+
+                        <div class="eyebrow">
+                            [ TELEGRAM BOT / PYTHON ]
+                        </div>
+
+                        <h1>
+                            BEAUTY <span class="accent">BOT</span>
+                        </h1>
+
+                        <p class="hero-copy">
+                            Цифровий адміністратор для салонів краси
+                            та приватних майстрів. Допомагає автоматизувати
+                            запис клієнтів, керування розкладом
+                            і щоденну комунікацію.
+                        </p>
+
+                        <div class="hero-actions">
+                            <a class="button" href="#pricing">
+                                Переглянути тарифи ↗
+                            </a>
+
+                            <a class="button secondary" href="#features">
+                                Можливості бота
+                            </a>
+                        </div>
+
+                    </div>
+
+                    <div class="bot-hero-visual">
+                        <img
+                            src="beauty-bot-lab.webp"
+                            alt="Інтерфейс Beauty Bot"
+                            onerror="this.style.display='none'"
+                        >
+                    </div>
+
+                </div>
+
+                <div class="bot-tech-tags">
+                    <span>Python</span>
+                    <span>Telegram Bot</span>
+                    <span>Google Calendar</span>
+                    <span>APScheduler</span>
+                </div>
+
+            </section>
+
+
+            <!-- ABOUT BOT -->
+            <section id="about-bot" class="reveal">
+
+                <div class="section-kicker">
+                    01 / Про проєкт
+                </div>
+
+                <h2>Що таке Beauty Bot?</h2>
+
+                <p class="bot-section-description">
+                    Beauty Bot — це Telegram-бот, який виконує роль
+                    цифрового адміністратора салону краси або приватного
+                    майстра. Клієнти можуть самостійно обирати послуги,
+                    дату та вільний час для запису, а власник отримує
+                    зручний інструмент для керування записами.
+                </p>
+
+                <div class="bot-info-grid">
+
+                    <article class="bot-info-card">
+                        <span class="bot-info-number">01</span>
+                        <h3>Для б'юті-сфери</h3>
+                        <p>
+                            Підходить для салонів краси,
+                            майстрів манікюру та інших
+                            спеціалістів сфери краси.
+                        </p>
+                    </article>
+
+                    <article class="bot-info-card">
+                        <span class="bot-info-number">02</span>
+                        <h3>Онлайн-запис</h3>
+                        <p>
+                            Клієнти можуть записуватися
+                            на процедури без необхідності
+                            чекати відповіді адміністратора.
+                        </p>
+                    </article>
+
+                    <article class="bot-info-card">
+                        <span class="bot-info-number">03</span>
+                        <h3>Окремий бот</h3>
+                        <p>
+                            Кожен клієнт отримує власний
+                            Telegram-бот із налаштованою
+                            інформацією про його бізнес.
+                        </p>
+                    </article>
+
+                </div>
+
+            </section>
+
+
+            <!-- FEATURES -->
+            <section id="features" class="reveal">
+
+                <div class="section-kicker">
+                    02 / Можливості
+                </div>
+
+                <h2>Основний функціонал</h2>
+
+                <p class="section-intro">
+                    Інструменти для автоматизації запису клієнтів
+                    та організації роботи майстра.
+                </p>
+
+                <div class="bot-feature-grid">
+
+                    <article class="bot-feature-card">
+                        <span class="bot-feature-icon">01</span>
+                        <h3>Онлайн-запис</h3>
+                        <p>
+                            Клієнт обирає послугу, дату
+                            та доступний час для запису.
+                        </p>
+                    </article>
+
+                    <article class="bot-feature-card">
+                        <span class="bot-feature-icon">02</span>
+                        <h3>Google Calendar</h3>
+                        <p>
+                            Інтеграція з календарем для створення
+                            подій та перевірки зайнятого часу.
+                        </p>
+                    </article>
+
+                    <article class="bot-feature-card">
+                        <span class="bot-feature-icon">03</span>
+                        <h3>Мої записи</h3>
+                        <p>
+                            Перегляд майбутніх записів
+                            і можливість скасувати бронювання.
+                        </p>
+                    </article>
+
+                    <article class="bot-feature-card">
+                        <span class="bot-feature-icon">04</span>
+                        <h3>Нагадування</h3>
+                        <p>
+                            Автоматичні повідомлення клієнтам
+                            перед запланованою процедурою.
+                        </p>
+                    </article>
+
+                    <article class="bot-feature-card">
+                        <span class="bot-feature-icon">05</span>
+                        <h3>Адмінпанель</h3>
+                        <p>
+                            Перегляд інформації про клієнтів,
+                            послуги та створені записи.
+                        </p>
+                    </article>
+
+                    <article class="bot-feature-card">
+                        <span class="bot-feature-icon">06</span>
+                        <h3>Інформація про салон</h3>
+                        <p>
+                            Адреса, контактний номер телефону,
+                            Telegram та Instagram.
+                        </p>
+                    </article>
+
+                </div>
+
+            </section>
+
+
+            <!-- EXTENDED FEATURES -->
+            <section id="extended-features" class="reveal">
+
+                <div class="section-kicker">
+                    03 / Розширення
+                </div>
+
+                <h2>Більше можливостей для бізнесу</h2>
+
+                <p class="section-intro">
+                    Додаткові інструменти для масштабування
+                    та ефективнішого керування салоном.
+                </p>
+
+                <div class="bot-feature-grid">
+
+                    <article class="bot-feature-card">
+                        <span class="bot-feature-icon">01</span>
+                        <h3>Розширений розклад</h3>
+                        <p>
+                            Робочі години, вихідні, відпустки,
+                            перерви та ручне керування записами.
+                        </p>
+                    </article>
+
+                    <article class="bot-feature-card">
+                        <span class="bot-feature-icon">02</span>
+                        <h3>CRM клієнтів</h3>
+                        <p>
+                            Історія відвідувань, кількість візитів,
+                            нотатки та вподобання клієнтів.
+                        </p>
+                    </article>
+
+                    <article class="bot-feature-card">
+                        <span class="bot-feature-icon">03</span>
+                        <h3>Програма лояльності</h3>
+                        <p>
+                            Бонусний баланс, знижки
+                            та персональні пропозиції.
+                        </p>
+                    </article>
+
+                    <article class="bot-feature-card">
+                        <span class="bot-feature-icon">04</span>
+                        <h3>Статистика</h3>
+                        <p>
+                            Кількість записів, популярні послуги,
+                            нові клієнти та скасування.
+                        </p>
+                    </article>
+
+                    <article class="bot-feature-card">
+                        <span class="bot-feature-icon">05</span>
+                        <h3>Передоплата</h3>
+                        <p>
+                            Можливість налаштувати передоплату
+                            та відстежувати статус платежу.
+                        </p>
+                    </article>
+
+                    <article class="bot-feature-card">
+                        <span class="bot-feature-icon">06</span>
+                        <h3>Кілька майстрів</h3>
+                        <p>
+                            Окремі графіки роботи, послуги
+                            та записи для кожного майстра.
+                        </p>
+                    </article>
+
+                </div>
+
+                <p class="bot-section-description feature-note">
+                    Розширені можливості залежать від обраного тарифу.
+                    Доступність окремих модулів та інтеграцій
+                    погоджується перед замовленням.
+                </p>
+
+            </section>
+
+
+            <!-- PRICING -->
+            <section class="pricing-section" id="pricing">
+
+                <div class="section-heading">
+                    <span class="section-label">// ВАРТІСТЬ</span>
+
+                    <h2>Оберіть свій тариф</h2>
+
+                    <p>
+                        Рішення для приватних майстрів,
+                        невеликих салонів та команд спеціалістів.
+                    </p>
+                </div>
+
+                <div class="pricing-grid">
+
+                    <!-- START -->
+                    <article class="pricing-card">
+
+                        <span class="pricing-name">START</span>
+
+                        <h3>999 грн</h3>
+
+                        <p class="pricing-subtitle">
+                            Налаштування бота
+                        </p>
+
+                        <div class="pricing-monthly">
+                            + 399 грн / місяць
+                        </div>
+
+                        <ul>
+                            <li>Онлайн-запис клієнтів</li>
+                            <li>Вибір послуги, дати та часу</li>
+                            <li>Інтеграція з Google Calendar</li>
+                            <li>Перевірка зайнятого часу</li>
+                            <li>Перегляд і скасування записів</li>
+                            <li>Автоматичні нагадування</li>
+                            <li>Інформація про салон або майстра</li>
+                            <li>Базова адмінпанель</li>
+                            <li>Базова технічна підтримка</li>
+                        </ul>
+
+                        <a class="button pricing-button"
+                           href="https://t.me/Danielnchik"
+                           target="_blank"
+                           rel="noopener noreferrer">
+                            Замовити START ↗
+                        </a>
+
+                    </article>
+
+
+                    <!-- PRO -->
+                    <article class="pricing-card featured">
+
+                        <span class="pricing-name">PRO</span>
+
+                        <span class="pricing-badge">
+                            Розширені можливості
+                        </span>
+
+                        <h3>1 999 грн</h3>
+
+                        <p class="pricing-subtitle">
+                            Налаштування бота
+                        </p>
+
+                        <div class="pricing-monthly">
+                            + 599 грн / місяць
+                        </div>
+
+                        <ul>
+                            <li>Усе з START</li>
+                            <li>Розширене керування розкладом</li>
+                            <li>CRM та історія відвідувань</li>
+                            <li>Нотатки про клієнтів</li>
+                            <li>Програма лояльності</li>
+                            <li>Бонуси та знижки</li>
+                            <li>Автоматизовані повідомлення</li>
+                            <li>Статистика салону</li>
+                            <li>Базова технічна підтримка</li>
+                        </ul>
+
+                        <a class="button pricing-button"
+                           href="https://t.me/Danielnchik"
+                           target="_blank"
+                           rel="noopener noreferrer">
+                            Замовити PRO ↗
+                        </a>
+
+                    </article>
+
+
+                    <!-- BUSINESS -->
+                    <article class="pricing-card">
+
+                        <span class="pricing-name">BUSINESS</span>
+
+                        <h3>3 999 грн</h3>
+
+                        <p class="pricing-subtitle">
+                            Налаштування бота
+                        </p>
+
+                        <div class="pricing-monthly">
+                            + 999 грн / місяць
+                        </div>
+
+                        <ul>
+                            <li>Усе з PRO</li>
+                            <li>Підтримка кількох майстрів</li>
+                            <li>Окремі графіки майстрів</li>
+                            <li>Вибір майстра клієнтом</li>
+                            <li>Передоплата за процедури</li>
+                            <li>Контроль статусу платежів</li>
+                            <li>Вебпанель керування</li>
+                            <li>Розширена аналітика</li>
+                            <li>Керування персоналом</li>
+                            <li>Розширена підтримка</li>
+                        </ul>
+
+                        <a class="button pricing-button"
+                           href="https://t.me/Danielnchik"
+                           target="_blank"
+                           rel="noopener noreferrer">
+                            Замовити BUSINESS ↗
+                        </a>
+
+                    </article>
+
+                </div>
+
+                <p class="pricing-note">
+                    Разова оплата покриває початкове налаштування
+                    та конфігурацію бота. Щомісячна оплата покриває
+                    використання сервісу, хостинг у межах обраної
+                    моделі та технічну підтримку.
+                    Окремий VPS, додаткові функції та індивідуальні
+                    інтеграції оплачуються додатково.
+                </p>
+
+            </section>
+
+
+            <!-- ADDITIONAL SERVICES -->
+            <section id="additional-services" class="reveal">
+
+                <div class="section-kicker">
+                    04 / Додаткові послуги
+                </div>
+
+                <h2>Індивідуальні можливості</h2>
+
+                <p class="section-intro">
+                    Додаткові налаштування та послуги
+                    для адаптації бота під ваш бізнес.
+                </p>
+
+                <div class="bot-info-grid">
+
+                    <article class="bot-info-card">
+                        <span class="bot-info-number">01</span>
+                        <h3>Додатковий майстер</h3>
+                        <p>
+                            +250 грн / місяць
+                        </p>
+                    </article>
+
+                    <article class="bot-info-card">
+                        <span class="bot-info-number">02</span>
+                        <h3>Індивідуальний дизайн</h3>
+                        <p>
+                            Від 300 грн
+                        </p>
+                    </article>
+
+                    <article class="bot-info-card">
+                        <span class="bot-info-number">03</span>
+                        <h3>Додаткова функція</h3>
+                        <p>
+                            Від 250 грн
+                        </p>
+                    </article>
+
+                    <article class="bot-info-card">
+                        <span class="bot-info-number">04</span>
+                        <h3>Індивідуальна інтеграція</h3>
+                        <p>
+                            Вартість визначається індивідуально.
+                        </p>
+                    </article>
+
+                    <article class="bot-info-card">
+                        <span class="bot-info-number">05</span>
+                        <h3>Окремий VPS</h3>
+                        <p>
+                            +299 грн / місяць
+                        </p>
+                    </article>
+
+                </div>
+
+            </section>
+
+
+            <!-- CONTACT -->
+            <section id="contact" class="reveal">
+
+                <div class="contact-panel">
+
+                    <div class="section-kicker">
+                        05 / Замовлення
+                    </div>
+
+                    <h2>
+                        Зацікавив Beauty Bot?
+                    </h2>
+
+                    <p>
+                        Напиши мені в Telegram, щоб обговорити
+                        потреби твого бізнесу, обрати тариф
+                        та узгодити налаштування бота.
+                    </p>
+
+                    <a class="button"
+                       href="https://t.me/Danielnchik"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        Написати в Telegram ↗
+                    </a>
+
+                </div>
+
+            </section>
+
+        </div>
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="container footer-inner">
+
+            <span>
+                © <span id="year">2026</span> chinkadze_dev
+            </span>
+
+            <a href="index.html#projects">
+                ← Усі проєкти
+            </a>
+
+        </div>
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
