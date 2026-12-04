@@ -140,7 +140,28 @@ if (calculator) {
         calculatePrice();
 
     });
-
+ 
     // Початковий розрахунок
     calculatePrice();
 }
+
+
+// BEAUTY BOT — перехід до замовлення тарифу
+document.addEventListener("click", function (event) {
+    const button = event.target.closest("[data-order]");
+
+    if (!button) return;
+
+    const telegramWebApp = window.Telegram?.WebApp;
+
+    // Якщо сайт відкритий у Telegram Mini App
+    if (
+        telegramWebApp &&
+        typeof telegramWebApp.openTelegramLink === "function"
+    ) {
+        event.preventDefault();
+        telegramWebApp.openTelegramLink(button.href);
+    }
+
+    // У браузері працює стандартне посилання href
+});
